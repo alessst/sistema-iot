@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard de Dispositivos</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>Dashboard de Dispositivos</h1>
+    <table border="1">
+        <tr>
+            <th>MAC</th>
+            <th>Status</th>
+            <th>Última Comunicação</th>
+            <th>Detalhes</th>
+        </tr>
+        {% for mac, data in devices.items() %}
+        <tr>
+            <td>{{ mac }}</td>
+            <td style="color: {{ 'green' if (datetime.now() - datetime.fromisoformat(data['ultima_comunicacao'])).seconds < 60 else 'red' }}">
+                {{ "Online" if (datetime.now() - datetime.fromisoformat(data['ultima_comunicacao'])).seconds < 60 else "Offline" }}
+            </td>
+            <td>{{ data['ultima_comunicacao'] }}</td>
+            <td>{{ data['dados'] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <a href="/cadastro">Registrar novo dispositivo</a>
+</body>
+</html>

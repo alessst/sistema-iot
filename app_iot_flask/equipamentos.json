@@ -1,0 +1,54 @@
+{
+  "lampu1": {
+    "registrado": false,
+    "detalhes": {},
+    "ultima_comunicacao": "2025-02-04T13:41:37.339582",
+    "dados": 1
+  },
+  "lampu5": {
+    "registrado": false,
+    "detalhes": {},
+    "ultima_comunicacao": "2025-02-04T13:41:37.341581",
+    "dados": 0
+  },
+  "lampu3": {
+    "registrado": false,
+    "detalhes": {},
+    "ultima_comunicacao": "2025-02-04T13:41:37.341581",
+    "dados": 1
+  },
+  "lampu4": {
+    "registrado": false,
+    "detalhes": {},
+    "ultima_comunicacao": "2025-02-04T13:41:37.342579",
+    "dados": 0
+  },
+  "lampu2": {
+    "registrado": false,
+    "detalhes": {},
+    "ultima_comunicacao": "2025-02-04T13:41:37.343575",
+    "dados": 1
+  },
+  "lampu6": {
+    "registrado": false,
+    "detalhes": {},
+    "ultima_comunicacao": "2025-02-04T13:41:37.345571",
+    "dados": 0
+  },
+  "relay": {
+    "registrado": false,
+    "detalhes": {},
+    "ultima_comunicacao": "2025-02-04T13:42:12.861023",
+    "dados": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  }
+}

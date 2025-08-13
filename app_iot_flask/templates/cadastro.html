@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Dispositivos</title>
+</head>
+<body>
+    <h1>Cadastro de Dispositivos</h1>
+    <form method="POST">
+        <label>MAC:</label>
+        <select name="mac">
+            {% for mac, data in devices.items() if not data["registrado"] %}
+                <option value="{{ mac }}">{{ mac }}</option>
+            {% endfor %}
+        </select><br>
+        <label>Nome:</label>
+        <input type="text" name="nome" required><br>
+        <label>Modelo:</label>
+        <input type="text" name="modelo" required><br>
+        <label>Local:</label>
+        <input type="text" name="local" required><br>
+        <button type="submit">Registrar</button>
+    </form>
+    <a href="/">Voltar</a>
+</body>
+</html>
